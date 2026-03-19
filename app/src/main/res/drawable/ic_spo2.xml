@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="48dp"
+    android:height="48dp"
+    android:viewportWidth="48"
+    android:viewportHeight="48">
+
+    <!-- Background Circle (Light Cyan) -->
+    <path
+        android:fillColor="#E0F7FA"
+        android:pathData="M24,2A22,22 0,1 1,2,24A22,22 0,0 1,24,2Z" />
+
+    <!-- Main Blood Drop (Dark Red) -->
+    <path
+        android:fillColor="#7B1113"
+        android:pathData="M24,8c0,0 -11,13.5 -11,21.5a11,11 0,1 0,22 0c0,-8 -11,-21.5 -11,-21.5z" />
+
+    <!-- Top-Right Highlight Wedge -->
+    <path
+        android:fillColor="#E0F7FA"
+        android:pathData="M24,11 L24,26 L34,23 Z" />
+
+    <!-- "O" from O2 (Ring) -->
+    <path
+        android:fillColor="#E0F7FA"
+        android:pathData="M24,27a5,5 0,1 0,0,10 5,5 0,1 0,0,-10z M24,29a3,3 0,1 1,0,6 3,3 0,1 1,0,-6z" />
+
+    <!-- "2" from O2 -->
+    <path
+        android:fillColor="#E0F7FA"
+        android:pathData="M30,33.5h3v0.8h-4v-0.5l1,-1c0.5,-0.5 0.8,-0.8 0.8,-1.2c0,-0.4 -0.3,-0.7 -0.7,-0.7c-0.4,0 -0.7,0.3 -0.7,0.7h-0.8c0,-0.8 0.7,-1.5 1.5,-1.5s1.5,0.7 1.5,1.5c0,0.6 -0.3,1.1 -0.8,1.6l-0.8,0.8z" />
+
+    <!-- Bubbles -->
+    <path android:fillColor="#E0F7FA" android:pathData="M27,21a1.5,1.5 0,1 1,3 0 1.5,1.5 0,1 1,-3 0" />
+    <path android:fillColor="#E0F7FA" android:pathData="M31,23a2,2 0,1 1,4 0 2,2 0,1 1,-4 0" />
+    <path android:fillColor="#E0F7FA" android:pathData="M29,18a1,1 0,1 1,2 0 1,1 0,1 1,-2 0" />
+
+    <!-- Bottom Left Accent Curve -->
+    <path
+        android:strokeColor="#E0F7FA"
+        android:strokeWidth="2"
+        android:strokeLineCap="round"
+        android:pathData="M17,30a7,7 0,0 0,7,7" />
+
+</vector>

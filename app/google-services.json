@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "590292362073",
+    "project_id": "mhealth-app-1998b",
+    "storage_bucket": "mhealth-app-1998b.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:590292362073:android:22ed4954e73b2647ada248",
+        "android_client_info": {
+          "package_name": "com.example.mhealth"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "590292362073-g45j47aaf077es0r62fp1bbhcamc2obc.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.mhealth",
+            "certificate_hash": "9c5a30ae751bcc6db6702cc2c97363798ee68ddd"
+          }
+        },
+        {
+          "client_id": "590292362073-0r9i8akf2s49f8a2jprj4q42shg7nnql.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAfw_nQ5_BC7cs14TAKHYiJbD3EqxT1qr8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "590292362073-0r9i8akf2s49f8a2jprj4q42shg7nnql.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

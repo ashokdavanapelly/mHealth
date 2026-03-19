@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <color name="app_background">#eff8ff</color>
+    <color name="card_background">#FFFFFF</color>
+
+    <color name="text_primary">#212121</color>
+    <color name="text_secondary">#757575</color>
+    <color name="text_value">#000000</color>
+
+    <color name="accent_teal">#00796B</color>
+    <color name="accent_red">#F44336</color>
+    <color name="divider">#BDBDBD</color>
+
+    <color name="progress_track">#E0E0E0</color>
+    <color name="heart_rate_progress">#F44336</color>
+</resources>
